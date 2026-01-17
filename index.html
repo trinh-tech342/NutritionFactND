@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Luxury Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">🌿 NUTRITION PRO</div>
+            <nav>
+                <button class="active">Dashboard</button>
+                <a href="URL_GOOGLE_SHEET_CUA_BAN" target="_blank" class="btn-sheet">Mở Google Sheet ↗</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h1>Chào buổi sáng, sức khỏe là vàng!</h1>
+            </header>
+
+            <section class="form-section">
+                <div class="card">
+                    <h3>Nhập dữ liệu bữa ăn</h3>
+                    <form id="nutritionForm">
+                        <input type="text" id="foodName" placeholder="Tên thực phẩm" required>
+                        <div class="input-group">
+                            <input type="number" id="calories" placeholder="Calo (kcal)" required>
+                            <input type="number" id="protein" placeholder="Protein (g)">
+                        </div>
+                        <div class="input-group">
+                            <input type="number" id="carbs" placeholder="Carbs (g)">
+                            <input type="number" id="fat" placeholder="Fat (g)">
+                        </div>
+                        <button type="submit" id="submitBtn">Lưu dữ liệu</button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="data-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Nhật ký gần đây</h3>
+                        <button onclick="fetchData()">Làm mới</button>
+                    </div>
+                    <table id="dataTable">
+                        <thead>
+                            <tr>
+                                <th>Thực phẩm</th>
+                                <th>Calo</th>
+                                <th>Protein</th>
+                                <th>Carbs</th>
+                                <th>Fat</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dataBody">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
